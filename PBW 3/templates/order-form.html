@@ -1,0 +1,21 @@
+<template id="tpl-order-form">
+  <div class="card">
+    <h2>Tambah Data Bahan Ajar</h2>
+
+    <br />
+
+    <input type="text" v-model="form.kode" placeholder="Kode Mata Kuliah" />
+
+    <br /><br />
+
+    <input type="text" v-model="form.judul" placeholder="Judul Mata Kuliah" />
+
+    <br /><br />
+
+    <input type="number" v-model="form.harga" placeholder="Harga" />
+
+    <br /><br />
+
+    <button class="btn btn-primary" @click="saveData">Simpan</button>
+  </div>
+</template>

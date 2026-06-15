@@ -1,0 +1,37 @@
+<template id="tpl-app-modal">
+
+<div
+    class="modal-overlay"
+    v-if="show">
+
+    <div class="modal-content">
+
+        <h3>{{ title }}</h3>
+
+        <p>{{ message }}</p>
+
+        <div class="modal-action">
+
+            <button
+                class="btn btn-danger"
+                @click="$emit('confirm')">
+
+                Ya
+
+            </button>
+
+            <button
+                class="btn"
+                @click="$emit('close')">
+
+                Batal
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+</template>

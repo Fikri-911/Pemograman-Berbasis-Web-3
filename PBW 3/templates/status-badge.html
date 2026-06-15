@@ -1,0 +1,25 @@
+<template id="tpl-status-badge">
+
+    <span>
+
+        <span
+            v-if="status === 'Aman'"
+            class="badge success">
+            🟢 Aman
+        </span>
+
+        <span
+            v-else-if="status === 'Menipis'"
+            class="badge warning">
+            🟠 Menipis
+        </span>
+
+        <span
+            v-else
+            class="badge danger">
+            🔴 Kosong
+        </span>
+
+    </span>
+
+</template>

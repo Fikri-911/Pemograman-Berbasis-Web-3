@@ -1,0 +1,37 @@
+<template id="tpl-tracking-do">
+  <div class="card">
+    <h2>Tracking Delivery Order</h2>
+
+    <br />
+
+    <input type="text" v-model="keyword" placeholder="Cari Nomor DO atau NIM" />
+
+    <br /><br />
+
+    <table>
+      <thead>
+        <tr>
+          <th>No DO</th>
+          <th>Nama</th>
+          <th>NIM</th>
+          <th>Status</th>
+          <th>Ekspedisi</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr v-for="item in filteredTracking">
+          <td>{{ item.doNumber }}</td>
+
+          <td>{{ item.nama }}</td>
+
+          <td>{{ item.nim }}</td>
+
+          <td>{{ item.status }}</td>
+
+          <td>{{ item.ekspedisi }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</template>
